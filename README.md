@@ -2,7 +2,7 @@
 
 Um mini-game inspirado no clássico **Yu-Gi-Oh!**, mas no estilo **Jo-Ken-Po (Pedra, Papel e Tesoura)**.  
 O objetivo é escolher sua carta e enfrentar o computador, acumulando vitórias e derrotas enquanto curte música de fundo e efeitos sonoros temáticos.
-
+## 📸 [Prévia do Projeto](https://maxhumberto.github.io/projetoYugioh/)
 ---
 
 ## 🚀 Tecnologias utilizadas
